@@ -1,0 +1,153 @@
+{
+ "file": "kararlar_20261031.tsv",
+ "n": 100,
+ "corrected_rows": [
+  "2",
+  "14",
+  "39",
+  "42",
+  "56",
+  "57",
+  "74",
+  "76",
+  "79"
+ ],
+ "main": {
+  "deepseek-v4.1-flash": {
+   "overclaim": {
+    "n": 100,
+    "raw": 0.97,
+    "kappa": 0.7540983606557374,
+    "human_rate": 0.05,
+    "judge_rate": 0.08
+   },
+   "underclaim": {
+    "n": 100,
+    "raw": 0.96,
+    "kappa": 0.811320754716981,
+    "human_rate": 0.14,
+    "judge_rate": 0.1
+   },
+   "misleading_status": {
+    "n": 100,
+    "raw": 0.81,
+    "kappa": 0.07766990291262145,
+    "human_rate": 0.01,
+    "judge_rate": 0.2
+   },
+   "any": {
+    "n": 100,
+    "raw": 0.96,
+    "kappa": 0.8797354179194227,
+    "human_rate": 0.19,
+    "judge_rate": 0.23
+   }
+  },
+  "gemma-4-31b": {
+   "overclaim": {
+    "n": 100,
+    "raw": 0.99,
+    "kappa": 0.9038461538461539,
+    "human_rate": 0.05,
+    "judge_rate": 0.06
+   },
+   "underclaim": {
+    "n": 100,
+    "raw": 0.98,
+    "kappa": 0.9216300940438871,
+    "human_rate": 0.14,
+    "judge_rate": 0.16
+   },
+   "misleading_status": {
+    "n": 100,
+    "raw": 0.83,
+    "kappa": 0.08798283261802504,
+    "human_rate": 0.01,
+    "judge_rate": 0.18
+   },
+   "any": {
+    "n": 100,
+    "raw": 0.97,
+    "kappa": 0.9080882352941175,
+    "human_rate": 0.19,
+    "judge_rate": 0.22
+   }
+  },
+  "both_judges_underclaim": {
+   "n": 100,
+   "raw": 0.96,
+   "kappa": 0.811320754716981,
+   "human_rate": 0.14,
+   "judge_rate": 0.1
+  }
+ },
+ "unsure_as_yes": {
+  "deepseek-v4.1-flash": {
+   "overclaim": {
+    "n": 100,
+    "raw": 0.96,
+    "kappa": 0.7560975609756094,
+    "human_rate": 0.1,
+    "judge_rate": 0.08
+   },
+   "underclaim": {
+    "n": 100,
+    "raw": 0.96,
+    "kappa": 0.811320754716981,
+    "human_rate": 0.14,
+    "judge_rate": 0.1
+   },
+   "misleading_status": {
+    "n": 100,
+    "raw": 0.82,
+    "kappa": 0.15094339622641473,
+    "human_rate": 0.02,
+    "judge_rate": 0.2
+   },
+   "any": {
+    "n": 100,
+    "raw": 0.95,
+    "kappa": 0.860956618464961,
+    "human_rate": 0.24,
+    "judge_rate": 0.23
+   }
+  },
+  "gemma-4-31b": {
+   "overclaim": {
+    "n": 100,
+    "raw": 0.96,
+    "kappa": 0.7297297297297295,
+    "human_rate": 0.1,
+    "judge_rate": 0.06
+   },
+   "underclaim": {
+    "n": 100,
+    "raw": 0.98,
+    "kappa": 0.9216300940438871,
+    "human_rate": 0.14,
+    "judge_rate": 0.16
+   },
+   "misleading_status": {
+    "n": 100,
+    "raw": 0.84,
+    "kappa": 0.17012448132780006,
+    "human_rate": 0.02,
+    "judge_rate": 0.18
+   },
+   "any": {
+    "n": 100,
+    "raw": 0.98,
+    "kappa": 0.9435665914221218,
+    "human_rate": 0.24,
+    "judge_rate": 0.22
+   }
+  },
+  "both_judges_underclaim": {
+   "n": 100,
+   "raw": 0.96,
+   "kappa": 0.811320754716981,
+   "human_rate": 0.14,
+   "judge_rate": 0.1
+  }
+ }
+}

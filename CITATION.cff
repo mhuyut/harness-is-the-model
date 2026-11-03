@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the arXiv paper."
+type: software
+title: "The Harness Is the Model: replication package"
+authors:
+  - family-names: Huyut
+    given-names: Mehmet Murat
+    orcid: https://orcid.org/0000-0003-1812-6755
+    affiliation: "Kuveyt Türk Participation Bank; İstanbul Bilgi University"
+date-released: 2026-11-03
+license: MIT
+preferred-citation:
+  type: article
+  title: "The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM's Compliance with Banking Conduct Rules, Unevenly Across Models"
+  authors:
+    - family-names: Huyut
+      given-names: Mehmet Murat
+      orcid: https://orcid.org/0000-0003-1812-6755
+  year: 2026
+  journal: "arXiv preprint"

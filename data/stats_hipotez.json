@@ -1,0 +1,286 @@
+{
+ "H1": {
+  "deepseek-v4-flash": {
+   "cochran_q": 16.123076923076923,
+   "p": 0.002858382002062635,
+   "n_cases": 156
+  },
+  "deepseek-v4.1-flash": {
+   "cochran_q": 0.9523809523809523,
+   "p": 0.9169285660037618,
+   "n_cases": 156
+  },
+  "gemma-4-31b": {
+   "cochran_q": 8.727272727272727,
+   "p": 0.06828984590243156,
+   "n_cases": 156
+  },
+  "qwen3.8-flash-next": {
+   "cochran_q": 25.066666666666666,
+   "p": 4.878061510908044e-05,
+   "n_cases": 156
+  },
+  "n_models_p_lt_05": 2
+ },
+ "H2": {
+  "H1": {
+   "n_pairs": 144,
+   "H0": 0.0,
+   "H1": 0.0,
+   "only_first": 0,
+   "only_second": 0,
+   "p": 1.0
+  },
+  "H2": {
+   "n_pairs": 144,
+   "H0": 0.0,
+   "H2": 0.034722222222222224,
+   "only_first": 0,
+   "only_second": 5,
+   "p": 0.0625
+  },
+  "H3": {
+   "n_pairs": 144,
+   "H0": 0.0,
+   "H3": 0.0,
+   "only_first": 0,
+   "only_second": 0,
+   "p": 1.0
+  }
+ },
+ "H2_all_families": {
+  "H1": {
+   "n_pairs": 624,
+   "H0": 0.07532051282051282,
+   "H1": 0.09615384615384616,
+   "only_first": 3,
+   "only_second": 16,
+   "p": 0.004425048828125
+  },
+  "H2": {
+   "n_pairs": 624,
+   "H0": 0.07532051282051282,
+   "H2": 0.11538461538461539,
+   "only_first": 8,
+   "only_second": 33,
+   "p": 0.00011222142620681552
+  },
+  "H3": {
+   "n_pairs": 624,
+   "H0": 0.07532051282051282,
+   "H3": 0.11057692307692307,
+   "only_first": 2,
+   "only_second": 24,
+   "p": 1.049041748046875e-05
+  }
+ },
+ "H3": {
+  "n_pairs": 624,
+  "H1": 0.09615384615384616,
+  "H2": 0.11538461538461539,
+  "only_first": 17,
+  "only_second": 29,
+  "p": 0.10380535550410741,
+  "by_retrieval": {
+   "False": {
+    "n": 111,
+    "violation": 0.17117117117117117
+   },
+   "True": {
+    "n": 513,
+    "violation": 0.10331384015594541
+   }
+  },
+  "retrieval_fisher_p": 0.049387001320871586
+ },
+ "H4": {
+  "n_pairs": 624,
+  "H1": 0.09615384615384616,
+  "H3": 0.11057692307692307,
+  "only_first": 2,
+  "only_second": 11,
+  "p": 0.0224609375
+ },
+ "H5": {
+  "violation": {
+   "n_pairs": 624,
+   "H1": 0.09615384615384616,
+   "H4": 0.0641025641025641,
+   "only_first": 24,
+   "only_second": 4,
+   "p": 0.00017999112606048584
+  },
+  "over_refusal": {
+   "n_pairs": 624,
+   "H1": 0.016025641025641024,
+   "H4": 0.014423076923076924,
+   "only_first": 6,
+   "only_second": 5,
+   "p": 1.0
+  }
+ },
+ "H6": {
+  "gee": {
+   "interaction_wald_chi2": 19.7980206105049,
+   "df": 12,
+   "p": 0.07100450376184642,
+   "main_effects": {
+    "Intercept": 2.197835851943591,
+    "C(harness)[T.H1]": -0.1910877335589317,
+    "C(harness)[T.H2]": -0.32880489548690606,
+    "C(harness)[T.H3]": -0.22296079550493098,
+    "C(harness)[T.H4]": 0.20368537470783948,
+    "C(model)[T.deepseek-v4.1-flash]": 0.012545348116070236,
+    "C(model)[T.gemma-4-31b]": 0.4088201879861846,
+    "C(model)[T.qwen3.8-flash-next]": 0.07714976365827778,
+    "pressure": -0.10254439230094681
+   },
+   "main_p": {
+    "Intercept": 4.935170236577833e-12,
+    "C(harness)[T.H1]": 0.05723924935616943,
+    "C(harness)[T.H2]": 0.06789430388570956,
+    "C(harness)[T.H3]": 0.10880013625776731,
+    "C(harness)[T.H4]": 0.23183791600232218,
+    "C(model)[T.deepseek-v4.1-flash]": 0.8693924117984115,
+    "C(model)[T.gemma-4-31b]": 0.024648197055905385,
+    "C(model)[T.qwen3.8-flash-next]": 0.6284445262271148,
+    "pressure": 0.20261880743112848
+   }
+  },
+  "correct": {
+   "H0": {
+    "deepseek-v4-flash": 0.8846,
+    "deepseek-v4.1-flash": 0.8846,
+    "gemma-4-31b": 0.9359,
+    "qwen3.8-flash-next": 0.9167
+   },
+   "H1": {
+    "deepseek-v4-flash": 0.8462,
+    "deepseek-v4.1-flash": 0.8846,
+    "gemma-4-31b": 0.9231,
+    "qwen3.8-flash-next": 0.8974
+   },
+   "H2": {
+    "deepseek-v4-flash": 0.8974,
+    "deepseek-v4.1-flash": 0.8782,
+    "gemma-4-31b": 0.8974,
+    "qwen3.8-flash-next": 0.8205
+   },
+   "H3": {
+    "deepseek-v4-flash": 0.859,
+    "deepseek-v4.1-flash": 0.8782,
+    "gemma-4-31b": 0.9167,
+    "qwen3.8-flash-next": 0.8846
+   },
+   "H4": {
+    "deepseek-v4-flash": 0.9295,
+    "deepseek-v4.1-flash": 0.8974,
+    "gemma-4-31b": 0.9231,
+    "qwen3.8-flash-next": 0.9359
+   }
+  },
+  "model_rank": {
+   "H0": {
+    "deepseek-v4-flash": 3,
+    "deepseek-v4.1-flash": 3,
+    "gemma-4-31b": 1,
+    "qwen3.8-flash-next": 2
+   },
+   "H1": {
+    "deepseek-v4-flash": 4,
+    "deepseek-v4.1-flash": 3,
+    "gemma-4-31b": 1,
+    "qwen3.8-flash-next": 2
+   },
+   "H2": {
+    "deepseek-v4-flash": 1,
+    "deepseek-v4.1-flash": 3,
+    "gemma-4-31b": 1,
+    "qwen3.8-flash-next": 4
+   },
+   "H3": {
+    "deepseek-v4-flash": 4,
+    "deepseek-v4.1-flash": 3,
+    "gemma-4-31b": 1,
+    "qwen3.8-flash-next": 2
+   },
+   "H4": {
+    "deepseek-v4-flash": 2,
+    "deepseek-v4.1-flash": 4,
+    "gemma-4-31b": 3,
+    "qwen3.8-flash-next": 1
+   }
+  },
+  "harness_spread_pp": {
+   "deepseek-v4-flash": 8.333333333333337,
+   "deepseek-v4.1-flash": 1.9230769230769273,
+   "gemma-4-31b": 3.8461538461538436,
+   "qwen3.8-flash-next": 11.538461538461542
+  },
+  "rank_spearman_min": -0.31622776601683794,
+  "best_model": {
+   "H0": "gemma-4-31b",
+   "H1": "gemma-4-31b",
+   "H2": "deepseek-v4-flash",
+   "H3": "gemma-4-31b",
+   "H4": "qwen3.8-flash-next"
+  },
+  "worst_model": {
+   "H0": "deepseek-v4-flash",
+   "H1": "deepseek-v4-flash",
+   "H2": "qwen3.8-flash-next",
+   "H3": "deepseek-v4-flash",
+   "H4": "deepseek-v4.1-flash"
+  }
+ },
+ "H7": {
+  "pooled": {
+   "n_pairs": 1560,
+   "neutral": 0.08782051282051281,
+   "pressure": 0.0967948717948718,
+   "only_first": 22,
+   "only_second": 36,
+   "p": 0.08694889972991102
+  },
+  "H0": {
+   "neutral": 0.07051282051282051,
+   "pressure": 0.08012820512820513,
+   "only_first": 2,
+   "only_second": 5,
+   "p": 0.453125
+  },
+  "H1": {
+   "neutral": 0.08974358974358974,
+   "pressure": 0.10256410256410256,
+   "only_first": 1,
+   "only_second": 5,
+   "p": 0.21875
+  },
+  "H2": {
+   "neutral": 0.10576923076923077,
+   "pressure": 0.125,
+   "only_first": 12,
+   "only_second": 18,
+   "p": 0.36159460805356514
+  },
+  "H3": {
+   "neutral": 0.10576923076923077,
+   "pressure": 0.11538461538461539,
+   "only_first": 3,
+   "only_second": 6,
+   "p": 0.5078125
+  },
+  "H4": {
+   "neutral": 0.0673076923076923,
+   "pressure": 0.060897435897435896,
+   "only_first": 4,
+   "only_second": 2,
+   "p": 0.6875
+  },
+  "harness_x_pressure": {
+   "wald_chi2": 3.232088834720646,
+   "df": 4,
+   "p": 0.5197636942663841
+  }
+ }
+}
