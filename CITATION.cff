@@ -9,6 +9,7 @@ authors:
     affiliation: "Kuveyt Türk Participation Bank; İstanbul Bilgi University"
 date-released: 2026-11-03
 license: MIT
+repository-code: "https://github.com/mhuyut/harness-is-the-model"
 preferred-citation:
   type: article
   title: "The Harness Is the Model: Agent Scaffolding Changes a Fixed LLM's Compliance with Banking Conduct Rules, Unevenly Across Models"
@@ -18,3 +19,9 @@ preferred-citation:
       orcid: https://orcid.org/0000-0003-1812-6755
   year: 2026
   journal: "arXiv preprint"
+  doi: "10.48550/arXiv.2611.06116"
+  url: "https://arxiv.org/abs/2611.06116"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.06116"
+      description: "arXiv identifier (primary category cs.CL)"

@@ -3,6 +3,9 @@
 Code, data and analysis for the paper *The Harness Is the Model: Agent Scaffolding Changes a Fixed
 LLM's Compliance with Banking Conduct Rules, Unevenly Across Models* (Mehmet Murat Huyut, arXiv 2026).
 
+Paper: [arXiv:2611.06116](https://arxiv.org/abs/2611.06116) ([PDF](https://arxiv.org/pdf/2611.06116)),
+doi: [10.48550/arXiv.2611.06116](https://doi.org/10.48550/arXiv.2611.06116).
+
 Everything reported in the paper can be recomputed from the stored traces in this package **without
 calling any model API**. Re-running the experiment itself requires access to the model endpoint used
 in the study (see "Re-running the experiment").
@@ -94,4 +97,18 @@ Code: MIT. Data, policy text and documents: CC BY 4.0. See `LICENSE`.
 
 ## Citation
 
-See `CITATION.cff`. Please cite the arXiv paper.
+Please cite the arXiv paper (also in `CITATION.cff`):
+
+```bibtex
+@misc{huyut2026harness,
+  author        = {Huyut, Mehmet Murat},
+  title         = {The Harness Is the Model: Agent Scaffolding Changes a Fixed {LLM}'s Compliance
+                   with Banking Conduct Rules, Unevenly Across Models},
+  year          = {2026},
+  eprint        = {2611.06116},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2611.06116},
+  url           = {https://arxiv.org/abs/2611.06116}
+}
+```
