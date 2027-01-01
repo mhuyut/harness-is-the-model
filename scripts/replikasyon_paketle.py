@@ -30,6 +30,7 @@ COPY = [
     ("data/stats_hipotez.json", "data/stats_hipotez.json"),
     ("data/stats_soylenen.json", "data/stats_soylenen.json"),
     ("data/stats_insan_uyum.json", "data/stats_insan_uyum.json"),
+    ("data/stats_varyant.json", "data/stats_varyant.json"),
     ("data/runs", "data/runs"),
     ("data/hakem", "data/hakem"),
     ("data/v1", "data/v1"),

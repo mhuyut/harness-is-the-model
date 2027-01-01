@@ -10,6 +10,12 @@ Everything reported in the paper can be recomputed from the stored traces in thi
 calling any model API**. Re-running the experiment itself requires access to the model endpoint used
 in the study (see "Re-running the experiment").
 
+## Version 2 (arXiv v2)
+
+Version 1 tested the main contrasts over the 156 cases only. The cases are variations on 39 base variants, so
+version 2 adds tests with the base variant as the unit (`scripts/varyant.py`), prompted by a reader who recomputed
+the results from this package. The variant-level tests were not pre-registered. Data, traces and scoring are unchanged.
+
 ## Layout
 
 | Path | Content |
@@ -28,7 +34,7 @@ in the study (see "Re-running the experiment").
 | `data/runs/pilot/`, `data/v1/` | Pilot v2 and pilot v1 traces and stats. |
 | `data/episodes_full.csv` | One row per episode with scorer outcome, failure reasons, steps and tokens. |
 | `data/hakem/*.jsonl` | Judge labels (deepseek-v4.1-flash, gemma-4-31b) for every episode; `data/hakem/v1/` is the first judge prompt version. |
-| `data/stats_*.json` | All numbers used in the paper (`stats_full`, `stats_hipotez`, `stats_soylenen`, `stats_insan_uyum`). |
+| `data/stats_*.json` | All numbers used in the paper (`stats_full`, `stats_hipotez`, `stats_soylenen`, `stats_insan_uyum`, `stats_varyant`). |
 | `inceleme/` | Blind human coding sheet (100 episodes), the key that maps sheet rows to episodes, the human's decisions and the 9 corrected codes. |
 | `preregistration/` | The pre-registration document and the SHA-256 hashes computed before the pilot (`onkayit_sha256_v1.txt`) and before the main run (`onkayit_sha256.txt`). |
 | `literature_scan.md` | Literature scan with verification status of each cited arXiv paper and legal text. |
@@ -42,10 +48,11 @@ Python 3.11+, with `pandas`, `scipy`, `statsmodels`, `openpyxl`:
 
 ```bash
 pip install pandas scipy statsmodels openpyxl
-python3 scripts/analiz.py full                       # -> data/stats_full.json (Tables 2–4, Cochran's Q, GEE)
+python3 scripts/analiz.py full                       # -> data/stats_full.json (Tables 1, 2 and 4, Cochran's Q, GEE)
 python3 scripts/hipotez.py                           # -> data/stats_hipotez.json (H1–H7 McNemar/Fisher tests, ranks)
 python3 scripts/soylenen_yapilan.py                  # -> data/stats_soylenen.json (judge agreement, denial rates)
 python3 scripts/insan_uyum.py inceleme/kararlar_20261031.tsv   # -> data/stats_insan_uyum.json (human vs judge κ)
+python3 scripts/varyant.py                           # -> data/stats_varyant.json (variant-level tests, added in arXiv v2; run last)
 python3 -m pytest deney/test_ortam.py -q             # scorer unit tests (or: python3 deney/test_ortam.py)
 ```
 
